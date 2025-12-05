@@ -8,6 +8,7 @@ public class SampleTest
 	public void virat()
 	{
 		System.out.println("Virat");
+		System.out.println("Jadeja");
 	}
 
 }
